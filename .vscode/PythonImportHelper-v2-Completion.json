@@ -1,0 +1,27 @@
+[
+    {
+        "label": "CardConnectionException",
+        "importPath": "smartcard.Exceptions",
+        "description": "smartcard.Exceptions",
+        "isExtraImport": true,
+        "detail": "smartcard.Exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "readers",
+        "importPath": "smartcard.System",
+        "description": "smartcard.System",
+        "isExtraImport": true,
+        "detail": "smartcard.System",
+        "documentation": {}
+    },
+    {
+        "label": "r",
+        "kind": 5,
+        "importPath": "read_tag",
+        "description": "read_tag",
+        "peekOfCode": "r = readers()\nprint(\"Available readers:\", r)\nif r:\n    reader = r[1]  # Broadcom Contactless SmartCard\n    connection = reader.createConnection()\n    try:\n        # Use getStatusChange to see if a card is present\n        connection.connect()  # or use try/except\n        atr = connection.getATR()\n        print(\"ATR:\", [hex(x) for x in atr])",
+        "detail": "read_tag",
+        "documentation": {}
+    }
+]
